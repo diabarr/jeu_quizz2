@@ -1,0 +1,104 @@
+{
+  "pack_id": "mythologie",
+  "title": "Black Metal bands",
+  "description": "Tout a été écrit par un médecin",
+  "cover": "media/cover.jpg",
+  "language": "fr",
+  "rtl": false,
+  "open_ended": true,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+    {
+		"id": "bmlogo1",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/watain-logo.png",
+		"answer": "Watain",
+		"aliases": ["watain"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo2",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/woods-of-ypres-logo.png",
+		"answer": "Woods of Ypres",
+		"aliases": ["woods of ypres", "woods of Ypres", "Woods of ypres"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo3",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/vintersorg-logo.jpg",
+		"answer": "Vintersorg",
+		"aliases": ["vintersorg"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo4",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/enisum-logo.jpg",
+		"answer": "Enisum",
+		"aliases": ["enisum"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo5",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/nokturnal-mortum-logo.jpg",
+		"answer": "Nokturnal Mortum",
+		"aliases": ["nokturnalmortum", "NokturnalMortum", "nokturnal mortum"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo6",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/anorexia-nervosa-logo.png",
+		"answer": "Anorexia Nervosa",
+		"aliases": ["anorexia nervosa", "anorexianervosa"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo7",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/antrisch-logo.jpg",
+		"answer": "Antrisch",
+		"aliases": ["antrisch"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo8",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/brutaltruth-logo.jpg",
+		"answer": "Brutal Truth",
+		"aliases": ["brutal truth"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo9",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/les-chants-du-nihil-logo.jpg",
+		"answer": "Les Chants du Nihil",
+		"aliases": ["les chants du nihil", "chants du nihil"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "bmlogo10",
+		"prompt": "Quel est le nom de ce groupe ?",
+		"image": "media/temple-of-demigod-logo.jpg",
+		"answer": "Temple of Demigod",
+		"aliases": ["temple of demigod"],
+		"difficulty": "easy",
+		"explanation": ""
+    }
+  ]
+}

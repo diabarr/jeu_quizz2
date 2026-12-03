@@ -1,0 +1,77 @@
+{
+  "pack_id": "fusion",
+  "title": "Fusion",
+  "description": "Fuuusioooon ?",
+  "cover": "media/cover.png",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+	{
+	"id": "fusion1",
+	"image": "media/thomas.png",
+	"prompt": "Avec qui Son Goku a fusionné ?",
+	"choices": ["Chuggington", "Thomas the tank engine", "The Little Engine That Could", "Ivor the Engine"],
+	"answer": "Thomas the tank engine",
+	"explanation": ""
+	},
+	{
+	"id": "fusion2",
+	"image": "media/sailor.png",
+	"prompt": "Avec qui Son Goku a fusionné ?",
+	"choices": ["CardCaptor Sakura", "Haruhi Suzumiya", "Sailor Moon", "Yui Hirasawa (K-ON!)"],
+	"answer": "Sailor Moon",
+	"explanation": ""
+	},
+	{
+	"id": "fusion3",
+	"image": "media/geralt.png",
+	"prompt": "Avec qui Son Goku a fusionné ?",
+	"choices": ["Cloud Strife (FF)", "Geralt de Riv (The Witcher)", "Kratos (God of War", "Altair (Assassin's Creed)"],
+	"answer": "Geralt de Riv (The Witcher)",
+	"explanation": ""
+	},
+	{
+	"id": "fusion4",
+	"image": "media/elsa.png",
+	"prompt": "Avec qui Vegeta a fusionné ?",
+	"choices": ["Elsa (Reine des neiges)", "Harmonie (Super Mario Galaxy)", "Belle (La Belle et la Bête)", "Cendrillon"],
+	"answer": "Elsa (Reine des neiges)",
+	"explanation": ""
+	},
+	{
+	"id": "fusion5",
+	"image": "media/bob.png",
+	"prompt": "Avec qui Bob l'éponge a fusionné ?",
+	"choices": ["Pikachu", "Pohm", "Hamtaro", "Raichu"],
+	"answer": "Pikachu",
+	"explanation": ""
+	},
+	{
+	"id": "fusion6",
+	"image": "media/mcdo.png",
+	"prompt": "Avec qui Son Goku a fusionné ?",
+	"choices": ["Ca", "Le Joker", "Krusty le Clown", "Ronald McDonald"],
+	"answer": "Ronald McDonald",
+	"explanation": ""
+	},
+	{
+	"id": "fusion7",
+	"image": "media/gel.png",
+	"prompt": "Avec qui Son Goku a fusionné ?",
+	"choices": ["Un flacon de savon", "Un flacon de lessive liquide", "Un flacon de gel hydroalcolique", "Un flacon de dentifrice"],
+	"answer": "Un flacon de gel hydroalcolique",
+	"explanation": ""
+	},
+	{
+	"id": "fusion8",
+	"image": "media/xbox.png",
+	"prompt": "Avec qui Vegeta a fusionné ?",
+	"choices": ["Le COVID", "Xbox One", "Un déchet radioactif", "Green Lanterne (Ligue des Justiciers)" ],
+	"answer": "Xbox One",
+	"explanation": ""
+	}
+  ]
+}

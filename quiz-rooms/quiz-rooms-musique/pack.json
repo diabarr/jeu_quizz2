@@ -1,0 +1,85 @@
+{
+  "pack_id": "musique",
+  "title": "Musique",
+  "description": "Badaboum tsiii",
+  "cover": "media/cover.jpg",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+	{
+		"id": "musique1",
+		"image": "media/metallica-sm.jpg",
+		"prompt": "Avec quel orchestre symphonique Metallica enregistra l'album S&M ? ?",
+		"choices": ["Sydney", "San Francisco", "Los Angeles", "Oslo"],
+		"difficulty": "easy",
+		"answer": "San Francisco",
+		"explanation": ""
+	},
+	{
+		"id": "musique2",
+		"image": "media/rozana.jpg",
+		"prompt": "Qui a écrit la chanson originale de cette publicité Rozana ?",
+		"choices": ["Toto", "Santana", "Van Halen", "Journey"],
+		"difficulty": "easy",
+		"answer": "Toto",
+		"explanation": ""
+	},
+	{
+		"id": "musique3",
+		"image": "media/kaaris.jpg",
+		"difficulty": "easy",
+		"prompt": "D’oú vient le rappeur Kaaris ?",
+		"choices": ["Bobigny", "Aubervilliers", "Vitry-sur-Seine", "Sevran"],
+		"answer": "Sevran",
+		"explanation": "Sevran, 93270, Kaaris y fait référence très souvent avec l'appelation <<2-7-0>>, qui fait donc référence au 93- 270, code postal de la ville de Sevran"
+	},
+	{
+		"id": "musique4",
+		"image": "media/gorillaz.jpeg",
+		"prompt": "Qui qui c'est ?",
+		"choices": ["Godzillaz", "Gorillaz", "Gojiraz", "Grosnazi"],
+		"difficulty": "easy",
+		"answer": "Gorillaz",
+		"explanation": ""
+	},
+	{
+		"id": "musique5",
+		"image": "media/pyramid_albums.png",
+		"prompt": "Classez ces albums par sortie chronologique",
+		"choices": ["1-2-3-4", "3-2-1-4", "2-3-1-4", "4-3-2-1"],
+		"difficulty": "easy",
+		"answer": "1-2-3-4",
+		"explanation": "1977. All'n All - Earth Wind & Fire, 1984. Powerslave - Iron Maiden, 1989. Pyramid Part One - Pink FLoyd, 2007. Alive - Daft Punk"
+	},
+	{
+		"id": "musique6",
+		"image": "media/mannschaft.jpg",
+		"prompt": "Quelle référence culturelle n'apparait pas dans le morceau 'Mannschaft' de SCH et Freeze Corleone ?",
+		"choices": ["Robocop", "Ghostrider", "Goldorak", "V pour Vendetta"],
+		"difficulty": "easy",
+		"answer": "Goldorak",
+		"explanation": "0:38 - Robocop, 1:54: V pour Vendetta, 2:18: Ghostrider"
+	},
+	{
+		"id": "musique7",
+		"image": "media/zzccmxtp.jpg",
+		"prompt": "Quel artiste n'a pas participé à la ZZCCMXTP ?",
+		"choices": ["Alkpote", "Squeezie", "Le Grand JD", "Freeze Corleone"],
+		"difficulty": "easy",
+		"answer": "Freeze Corleone",
+		"explanation": "Alkpote: Violette et Citronnelle, Squeezie: Adieux les filles, Le Grand JD: JRPG."
+	},
+	{
+		"id": "musique8",
+		"image": "media/mario.jpg",
+		"prompt": "Quel était le véritable nom de Freddie Mercury ?",
+		"choices": ["John Entwistle", "Stevie Ray Vaughan", "Jared Leto", "Farrokh Bulsara"],
+		"difficulty": "easy",
+		"answer": "Farrokh Bulsara",
+		"explanation": ""
+	}
+  ]
+}

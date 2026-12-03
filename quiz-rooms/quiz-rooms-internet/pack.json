@@ -1,0 +1,77 @@
+{
+  "pack_id": "internet",
+  "title": "Internet",
+  "description": "Internet ! INTERNET !",
+  "cover": "media/cover.jpeg",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+    {
+		"id": "internet1",
+		"image": "media/zen.jpeg",
+		"prompt": "Qui sont les 2 présentateurs du late show Zen sur Twitch ?",
+		"choices": ["Amixem et Moustache", "Fred et Seb du Grenier", "Maxime Biaggi et Grimkujow", "Domingo et Kleman"],
+		"answer": "Maxime Biaggi et Grimkujow",
+		"explanation": ""
+	},
+	{
+		"id": "internet2",
+		"image": "media/apanyan.jpg",
+		"prompt": "T'as les crampté ?",
+		"choices": ["Apanyan", "Feur", "Quoicoubaka", "Dant Cousteau"],
+		"answer": "Apanyan",
+		"explanation": ""
+	},
+	{
+		"id": "internet3",
+		"image": "media/pokemon_pikachu.png",
+		"prompt": "Who's that Pokemon ?",
+		"choices": ["Pikachu", "Bulbizarre", "Carapuce", "Salamèche"],
+		"answer": "Pikachu",
+		"explanation": ""
+	},
+	{
+		"id": "internet4",
+		"image": "media/gentle.jpg",
+		"prompt": "Qui ne fait pas partie des Gentlemates ?",
+		"choices": ["Squeezie", "Gotaga", "Brawks", "DFG"],
+		"answer": "DFG",
+		"explanation": ""
+	},
+	{
+		"id": "internet5",
+		"image": "media/pokemon_virus.png",
+		"prompt": "Who's that Pokemon ?",
+		"choices": ["Racaillou", "Smogo", "Mine navale", "COVID"],
+		"answer": "COVID",
+		"explanation": ""
+	},
+	{
+		"id": "internet6",
+		"image": "media/allstar.jpg",
+		"prompt": "Qui n'a pas fait partie de la sélection de l'équipe de France au match Eleven All Stars face aux Espagnols, organisé par Aminematue ?",
+		"choices": ["Lebouseuh", "Zack Nani", "Billy RebeuDeter", "DFG", "Carlito", "Rivenzi"],
+		"answer": "DFG",
+		"explanation": ""
+	},
+	{
+		"id": "internet7",
+		"image": "media/rance.jpeg",
+		"prompt": "En quelle langue doit-on parler sur le Reddit /r/rance ?",
+		"choices": ["Vichyssois", "Rançois", "Rance", "Rançais" ],	
+		"answer": "Rançais",
+		"explanation": ""
+	},
+	{
+		"id": "internet8",
+		"image": "media/pokemon_jigg.png",
+		"prompt": "Who's that Pokemon ?",
+		"choices": ["Voltorbe", "Rondoudou", "Bouldeneu", "Saitama (One Punch Man" ],
+		"answer": "Rondoudou",
+		"explanation": ""
+	}
+  ]
+}

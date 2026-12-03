@@ -1,0 +1,94 @@
+{
+  "pack_id": "asylum",
+  "title": "Asylum",
+  "description": "De quelle copie s'agit-il ?",
+  "cover": "media/cover.jpg",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+    {
+		"id": "asylum1",
+		"prompt": "Quel est l'oeuvre originale de cette contrefaçon Asylum ?",
+		"image": "media/mars.jpg",
+		"choices": ["Prince of Persia", "Avatar", "La Momie", "Dune"],
+		"answer": "Avatar",
+		"aliases": ["Avatar"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "asylum2",
+		"prompt": "Quel est l'oeuvre originale de cette contrefaçon Asylum ?",
+		"image": "media/allan.jpg",
+		"choices": ["Indiana Jones et le Royaume du crâne de cristal", "Jumanji", "National Treasure", "Uncharted"],
+		"answer": "Indiana Jones et le Royaume du crâne de cristal",
+		"aliases": ["Indiana"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "asylum3",
+		"image": "media/10000.jpeg",
+		"prompt": "Quel est l'oeuvre originale de cette contrefaçon Asylum ?",
+		"choices": ["Jurassic Park", "Jurassic World", "10000", "King Kong"],
+		"answer": "10000",
+		"aliases": ["10000"],
+		"difficulty": "easy",
+		"explanation": ""
+	},
+	
+	{
+		"id": "asylum4",
+		"image": "media/jurassic.jpg",
+		"prompt": "Quel est l'oeuvre originale de cette contrefaçon Asylum ?",
+		"choices": ["Jurassic Park", "Jurassic World", "King Kong", "High School Musical"],
+		"answer": "Jurassic World",
+		"aliases": ["World"],
+		"difficulty": "easy",
+		"explanation": ""
+	},
+	{
+		"id": "asylum5",
+		"image": "media/200.jpg",
+		"prompt": "Quel est l'oeuvre originale de cette contrefaçon Asylum ?",
+		"choices": ["Fast and Furious", "Drive", "Need for speed", "Cars"],
+		"answer": "Fast and Furious",
+		"aliases": ["Fast and Furious"],
+		"difficulty": "easy",
+		"explanation": ""
+	},
+	{
+		"id": "asylum6",
+		"image": "media/milf.jpg",
+		"prompt": "Quel est l'oeuvre originale de cette contrefaçon Asylum ?",
+		"choices": ["Euro Trip", "American Pie", "The Girl Next Door", "The 40-year-old Virgin"],
+		"answer": "American Pie",
+		"aliases": ["American Pie"],
+		"difficulty": "easy",
+		"explanation": ""
+	},
+	{
+		"id": "asylum7",
+		"image": "media/abraham.jpg",
+		"prompt": "Quel est l'oeuvre originale de cette contrefaçon Asylum ?",
+		"choices": ["Underworld", "Resident Evil", "Abraham Lincoln chasseur de Vampires", "La Défense Lincoln"],
+		"answer": "Abraham Lincoln chasseur de Vampires",
+		"aliases": ["Abraham"],
+		"difficulty": "easy",
+		"explanation": ""
+	},
+	{
+		"id": "asylum8",
+		"image": "media/shark.jpg",
+		"prompt": "Quel est l'oeuvre originale de cette contrefaçon Asylum ?",
+		"choices": ["La planète des singes", "Les dents de la mer", "Sharknado", "Fantastic Planet" ],
+		"answer": "La planète des singes",
+		"aliases": ["planète"],
+		"difficulty": "easy",
+		"explanation": ""
+	}
+  ]
+}

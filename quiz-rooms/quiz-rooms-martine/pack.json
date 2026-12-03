@@ -1,0 +1,90 @@
+{
+  "pack_id": "martine",
+  "title": "Martine",
+  "description": "Martine fait la dingo",
+  "cover": "media/cover.jpg",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+    {
+		"id": "martine1",
+		"prompt": "Quel est le titre original de cette parodie ?",
+		"image": "media/martine_3grammes.jpg",
+		"choices": ["Martine fait de la bicyclette", "Martine, l'accident", "Martine en avion", "Martine dans la forêt"],
+		"answer": "Martine, l'accident",
+		"aliases": ["Martine, l'accident"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+	{
+		"id": "martine2",
+		"image": "media/martine_low-kick.jpg",
+		"prompt": "Quel est le titre original de cette parodie ?",
+		"choices": ["Martine dans la forêt", "Martine à la ferme", "Martine en classe découverte", "Martine au cirque"],
+		"answer": "Martine en classe découverte",
+		"aliases": ["Martine en classe découverte"],
+		"difficulty": "easy",
+		"explanation": ""
+	},
+ 	{
+		"id": "martine3",
+		"image": "media/martine_mahomet.jpg",
+		"prompt": "Quel est le titre original de cette parodie ?",
+		"choices": ["Martine, vive la rentrée", "Martine fait du théatre", "Martine à l'école", "Martine, la leçon de dessin"],
+		"aliases": ["Martine, vive la rentrée"],
+		"difficulty": "easy",
+		"answer": "Martine, vive la rentrée",
+		"explanation": ""
+	},
+	{
+		"id": "martine4",
+		"image": "media/martine_poney.jpg",
+		"prompt": "Quel est le titre original de cette parodie ?",
+		"choices": ["Martine et les marmitons", "Martine fait de la cuisine", "Martine a une étrange voisine", "Martine a perdu son chien"],
+		"aliases": ["Martine a une étrange voisine"],
+		"difficulty": "easy",
+		"answer": "Martine a une étrange voisine",
+		"explanation": ""
+	},
+	{
+		"id": "martine5",
+		"image": "media/martine_sncf.jpg",
+		"prompt": "Quel est le titre original de cette parodie ?",
+		"choices": ["Martine à la ferme", "Martine à la mer", "Martine, un mercredi pas comme les autres", "Martine en classe découverte"],
+		"difficulty": "easy",
+		"answer": "Martine à la ferme",
+		"explanation": ""
+	},
+	{
+		"id": "martine6",
+		"image": "media/martine_unijambiste.jpg",
+		"prompt": "Quel est le titre original de cette parodie ?",
+		"choices": ["Martine baby-sitter", "Martine et le prince mystérieux", "Martine, j’adore mon frère !...", "Martine fait du camping"],
+		"difficulty": "easy",
+		"answer": "Martine fait du camping",
+		"explanation": ""
+	},
+	{
+		"id": "martine7",
+		"image": "media/martine_sodo.jpg",
+		"prompt": "Quel est le titre original de cette parodie ?",
+		"choices": ["Martine va déménager", "Martine est malade", "Martine, j'adore mon frère !...", "Martine petite maman"],
+		"difficulty": "easy",
+		"answer": "Martine, j'adore mon frère !...",
+		"explanation": ""
+	},
+	{
+		"id": "martine8",
+		"image": "media/martine_dsk.jpeg",
+		"prompt": "Quel est le titre original de cette parodie ?",
+		"choices": ["Martine à la maison", "Martine, drôles de fantômes", "Martine fête maman", "Martine chez tante Lucie"],
+		"difficulty": "easy",
+		"answer": "Martine à la maison",
+		"explanation": ""
+	}
+
+  ]
+}

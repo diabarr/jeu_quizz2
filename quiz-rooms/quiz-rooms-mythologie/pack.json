@@ -1,0 +1,94 @@
+{
+  "pack_id": "mythologie",
+  "title": "Mythologie",
+  "description": "Des questions Mytho ?",
+  "cover": "media/cover.jpg",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+    {
+		"id": "mythologie1",
+		"prompt": "Quelle personnalité peut lier Minos, Astérion, le Liban, LREM et Jupiter ?",
+		"image": "media/europe.jpg",
+		"choices": ["Ulysse", "Icare", "Europe", "Thésée"],
+		"answer": "Europe",
+		"aliases": ["Europe"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "mythologie2",
+		"prompt": "En combien d'animaux réels Zeus, s'est-il métamorphosé ?",
+		"image": "media/zeus.jpg",
+		"choices": ["3", "6", "7", "8"],
+		"answer": "6",
+		"aliases": ["Zeus"],
+		"difficulty": "easy",
+		"explanation": ""
+    },
+    {
+		"id": "mythologie3",
+		"image": "media/cuchulainn.jpg",
+		"prompt": "Que signifie Cuchulainn, héro de la mythologie celtique irlandaise ?",
+		"choices": ["Chien de Culann", "Le Cheminant", "Roi du Connaught", "Le Gris de Macha"],
+		"answer": "Chien de Culann",
+		"aliases": ["Cuchulainn"],
+		"difficulty": "easy",
+		"explanation": "Setanta obtient ce nom en tuant le chien du forgeron qui gardait les portes d'Ulster. Pour son pardon, il devient le chien du forgeron le temps qu'un autre chien soit dressé"
+	},
+	
+	{
+		"id": "mythologie4",
+		"image": "media/odin.jpg",
+		"prompt": "Quel(s) compagnon(s) n'a(ont) pas entouré Odin ?",
+		"choices": ["Fenrir", "Sleipnir", "Hugin et Munin", "Guri et Freki"],
+		"answer": "Fenrir",
+		"aliases": ["Odin"],
+		"difficulty": "easy",
+		"explanation": "Fenrir est un loup géant, fils de Loki, considéré comme trop puissant par les dieux, il est enchaîné et sera libéré lors du Ragnarök <<Le loup engloutira Odin, et telle sera sa mort. Mais aussitôt, Vidar s'avancera et posera un pied sur la mâchoire inférieure du loup. [...] D'une main, il saisira la mâchoire supérieure du loup et lui déchirera la gueule: telle sera la mort du loup.>>"
+	},
+	{
+		"id": "mythologie5",
+		"image": "media/dieux_egyptiens.png",
+		"prompt": "Qui est Sobek ?",
+		"choices": ["1", "2", "3", "4"],
+		"answer": "1",
+		"aliases": ["Sobek"],
+		"difficulty": "easy",
+		"explanation": "Sobek <<Crocodile>>, dieu de l'eau et de la fertilité. Dans l'ordre: Sobek, Anubis dieu de l'embaumement, Sekhmet, puissance destructrice du Soleil, vengeance de Rê, et Horus, dieu du ciel protecteur des pharaons"
+	},
+	{
+		"id": "mythologie6",
+		"image": "media/Dagon1.jpg",
+		"prompt": "H.P. Lovecraft s'est inspiré d'une ancienne divinité syrienne de l'agriculture pour définir le seigneur des profonds. Quel est son nom ?",
+		"choices": ["Katulu", "Dagon", "Gordon Ramsès", "Apollon"],
+		"answer": "Dagon",
+		"aliases": ["Dagon"],
+		"difficulty": "easy",
+		"explanation": "Dagon apparaît généralement comme une figure patriarcale et souveraine du monde divin, et d'après une étymologie de son nom il est vu comme le dieu du grain et de l'agriculture"
+	},
+	{
+		"id": "mythologie7",
+		"image": "media/troie.jpg",
+		"prompt": "Qui n'a pas participé au siège de Troie après l'enlèvement d'Hélène ?",
+		"choices": ["Ulysse", "Ménélas", "Héraclès", "Hector"],
+		"answer": "Héraclès",
+		"aliases": ["Troie"],
+		"difficulty": "easy",
+		"explanation": "Héraclès participe et mène la Première guerre contre Troie. C'est en sauvant la cité de Troie contre Céto/Céton (monstre marin ou chef de guerre) que le roi de la cité, Laomédon, promet récompense à Héraclès. Or le roi trompa le héro qui au lieu de 2 chevaux divins promis, donna 2 chevaux ordinaires. En colère, Héraclès embarque pour se venger après avoir terminé ses 12 travaux. Héraclès et son armée et ses alliés brulent la cité et sa région et tuent le roi et ses fils."
+	},
+	{
+		"id": "mythologie8",
+		"image": "media/mithra.jpg",
+		"prompt": "Le culte de Mithra est un ancien culte mystère à rite initiatique et hiérarchie des fidèles vers -IIème s. D'où vient ce culte ?",
+		"choices": ["Iran", "Inde", "Egypte", "Gaule Narbonaise"],
+		"answer": "Iran",
+		"aliases": ["Mithra"],
+		"difficulty": "easy",
+		"explanation": "Le culte romain de Mithra est différent des cultes voués au même dieu dans le monde iranien, et à l'heure actuelle la majorité des spécialistes en déduit qu'il n'est pas importé tel quel dans l'Empire romain mais qu'il fait l'objet d'une création, par le biais d'un « bricolage » amalgamant éléments mythologiques et rituels perses, grecs et surtout romains."
+	}
+  ]
+}

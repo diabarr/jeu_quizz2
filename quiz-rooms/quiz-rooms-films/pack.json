@@ -1,0 +1,77 @@
+{
+  "pack_id": "cinema",
+  "title": "Cinéma",
+  "description": "Un pop corn et une sale salle",
+  "cover": "media/cover.jpg",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+	{
+		"id": "cinema1",
+		"image": "media/annihilation.jpg",
+		"prompt": "Vrai ou Faux ? Le film 'Annihilation' de Alex Garland de 2018 est une adaptation de la nouvelle 'The Colour Out of Space' de HP Lovecraft parue en 1927",
+		"choices": ["Vrai", "Faux"],	
+		"answer": "Faux",
+		"explanation": "Le film est une adaption de la nouvelle 'Annihilation' parue en 2014 de Jeff VanderMeer"
+	},
+	{
+		"id": "cinema2",
+		"image": "media/matrix.jpg",
+		"prompt": "Dans le premier film 'The Matrix', quelle pilule permet de sortir de la matrice ?",
+		"choices": ["Rouge", "Bleue"],	
+		"answer": "Rouge",
+		"explanation": ""
+	},
+	{
+		"id": "cinema3",
+		"image": "media/batman.jpg",
+		"prompt": "Quel est le principal vilain de 'Batman Returns' ?",
+		"choices": ["The Joker", "The Penguin", "L'Homme Mystère", "Bane"],
+		"answer": "The Penguin",
+		"explanation": ""
+	},
+	{
+		"id": "cinema4",
+		"image": "media/carpenter.jpg",
+		"prompt": "Quel film ne fait pas partie de la trilogie de l'Apocalypse de John Carpenter ?",
+		"choices": ["Fog (1980)", "The Thing (1982)", "Prince des ténèbres (1987)", "L'antre de la folie (1995)"],
+		"answer": "Fog (1980)",
+		"explanation": ""
+	},
+	{
+		"id": "cinema5",
+		"image": "media/bond.jpg",
+		"prompt": "Quel acteur interpréta l'agent 007 dans le film 'Die Another Day ?'",
+		"choices": ["Daniel Craig", "Pierce Brosnan", "George Lazenby", "Sean Connery"],
+		"answer": "Pierce Brosnan",
+		"explanation": ""
+	},
+	{
+		"id": "cinema6",
+		"image": "media/starwars.jpg",
+		"prompt": "Dans quel film, l'Amiral Ackbar prononce 'It's a trap !' ?",
+		"choices": ["Star Wars - Empire strikes back", "Star Trek - The Final Frontier", "Star Wars - Rogue One", "Star Wars - Return of the Jedi"],
+		"answer": "Star Wars - Return of the Jedi",
+		"explanation": ""
+	},
+	{
+		"id": "cinema7",
+		"image": "media/shaun.jpg",
+		"prompt": "Qui a réalisé le film 'Shaun of the Dead' ?",
+		"choices": ["Richard Donner", "Edgar Wright", "Stanley Kubrick", "Carol Reed"],	
+		"answer": "Edgar Wright",
+		"explanation": ""
+	},
+	{
+		"id": "cinema8",
+		"image": "media/asylum.jpg",
+		"prompt": "Quel film n'a pas été produit par la compagnie The Asylum ?",
+		"choices": ["2012", "Halloween Night", "Transmorphers", "Titanic II", "Paranormal Entity", "Age of the Hobbits", "Sharknado", "Alien Convergence" ],
+		"answer": "2012",
+		"explanation": ""
+	}
+  ]
+}

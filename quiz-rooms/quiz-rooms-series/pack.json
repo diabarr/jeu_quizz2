@@ -1,0 +1,85 @@
+{
+  "pack_id": "serie",
+  "title": "Série",
+  "description": "Netflix ? Non Piratebay",
+  "cover": "media/cover.jpg",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+    {
+      "id": "serie1",
+      "prompt": "Dans la série F.R.I.E.N.D.S, quel est le métier de Ross ?",
+      "image": "media/Ross.jpg",
+      "choices": ["Biologiste", "Archéologue", "Géologue", "Paléontologue"],
+	  "answer": "Paléontologue",
+      "difficulty": "easy",
+      "explanation": ""
+    },
+    {
+      "id": "serie2",
+      "prompt": "Dans la série Spin City, quel est le métier de Mike Flaherty ?",
+      "image": "media/MJFox.jpg",
+      "choices": ["Maire", "Adjoint au maire", "Conseiller municipal", "Attaché de presse"],
+	  "answer": "Adjoint au maire",
+      "difficulty": "easy",
+      "explanation": ""
+    },
+    {
+      "id": "serie3",
+      "prompt": "Dans quelle université travaillent Sheldon, Leonard, Raj et Howard de 'The Big Bang Theory' ?",
+      "image": "media/Sheldon.jpg",
+      "choices": ["California Institute of Technology", "Massachussetts Institute of Technology", "Princeton University", "Harvard University"],
+	  "answer": "California Institute of Technology",
+      "difficulty": "easy",
+      "explanation": ""
+    },
+    {
+      "id": "serie4",
+      "prompt": "Quelle chanteuse incarne une vampire dans la saison 5 (Hotel) de American Horror Story ?",
+      "image": "media/AHS5.jpg",
+      "choices": ["Miley Cyrus", "Katy Perry", "Kylie Minogue", "Lady Gaga"],
+	  "answer": "Lady Gaga",
+      "difficulty": "easy",
+      "explanation": ""
+    },
+    {
+      "id": "serie5",
+      "prompt": "Qui se cache derrière la batterie de Crimson Dawn ?",
+      "image": "media/crimson_dawn.jpg",
+      "choices": ["Jimmy Valmer", "Scott Malkinson", "Bebe Stevens", "Timmy Burch"],
+	  "answer": "Jimmy Valmer",
+      "difficulty": "easy",
+      "explanation": ""
+    },
+    {
+      "id": "serie6",
+      "prompt": "Dans la série Futurama, comment se déplace le Planet Express ?",
+      "image": "media/Planet-express.jpg",
+      "choices": ["Un réacteur à propulsion ionique amélioré par le carburant en excréments de Lord Nibbler", "Un moteur à distortion supraluminique utilisant la matère et l’anti-matière", "Un moteur à propulsion alimente par les rots alcolisés de Bender", "Ce n’est pas le Planet Express qui se déplace, c’est l’univers qui bouge autour du vaisseau"],
+	  "answer": "Ce n’est pas le Planet Express qui se déplace, c’est l’univers qui bouge autour du vaisseau",
+      "difficulty": "easy",
+      "explanation": ""
+    },
+    {
+      "id": "serie7",
+      "prompt": "Comment s’appelle le boys-band formé de Steve et ses amis dans la série American Dad ?",
+      "image": "media/b12.jpg",
+      "choices": ["ACAB", "Steve and the astronauts", "Boyz 12", "Crimson Dawn"],
+	  "answer": "Boyz 12",
+      "difficulty": "easy",
+      "explanation": ""
+    },
+    {
+      "id": "serie8",
+      "prompt": "The Walking Dead: Quel était le métier de Glenn avant l’épidémie ?",
+      "image": "media/glenn.jpg",
+      "choices": ["Informatitien", "Caissier", "Livreur de pizza", "Sans emploi"],
+	  "answer": "Livreur de pizza",
+      "difficulty": "easy",
+      "explanation": ""
+    }
+  ]
+}

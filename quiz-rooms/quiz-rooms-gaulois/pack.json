@@ -1,0 +1,68 @@
+{
+  "pack_id": "gaulois",
+  "title": "Gaulois",
+  "description": "Oh la belle Gaule ?",
+  "cover": "media/cover.jpg",
+  "language": "fr",
+  "rtl": false,
+  "version": "1.0.0",
+  "author": "diabarr",
+  "category": "Entertainment",
+  "questions": [
+    {
+      "id": "gaulois1",
+      "prompt": "Vrai ou Faux ? Si on appelle la période de la culture Celtique, la Protohistoire, c'est parce que les Celtes ne savent pas écrire.",
+      "image": "media/Britishmuseumwaterloohelmet.jpg",
+      "choices": ["Vrai", "Faux"],
+	  "answer": "Faux",
+      "aliases": ["faux"],
+      "difficulty": "easy",
+      "explanation": "Les Celtes savaient écrire mais ne le faisait pas beaucoup. En utilisant des alphabets étrusque, latin ou grec, les Celtes signaient, écrivaient des contrats, des insultes, des malédictions ... C'est la classe sacerdotale qui détient le savoir de l'écriture mais on pense qu'écrire le savoir c'est le figer."
+    },
+    {
+      "id": "gaulois2",
+      "prompt": "Sur quelle période s'étend la culture Celte en France ?",
+      "image": "media/Hochdorf_keltenmuseum0815.jpg",
+      "choices": ["Néolithique", "Age du Bronze", "Age du Fer", "Moyen Age"],
+	  "answer": "Age du Fer",
+      "difficulty": "easy",
+      "explanation": "Il y a 2 âges du fer qui s'étendent de -800 à -450 pour le premier âge du fer dit période Hallstatt et de -450 à -50, le second âge du fer dit période de La Tène. La conquête de la Gaule par César termine la protohistoire en Gaule et commence l'Antiquité."
+    },
+    {
+      "id": "gaulois3",
+      "prompt": "Vrai ou Faux ? Les Celtes sont des Gaulois.",
+      "image": "media/Gundestrup_cauldron_-_F.I.4277.jpg",
+      "choices": ["Vrai", "Faux"],
+	  "answer": "Faux",
+      "difficulty": "easy",
+      "explanation": "Les Gaulois sont des Celtes."
+    },
+    {
+      "id": "gaulois4",
+      "prompt": "Quel est le point commun entre Alésia, Gergovie, Bibracte et Corent ?",
+      "image": "media/Vercingetorix_se_rend_a_Cesar_1886_HPMotte.jpg",
+      "choices": ["Ce sont des victoires Romaines", "Ce sont des victoires Gauloises", "Ce sont des oppidas", "Ce sont des ensembles de Menhirs"],
+	  "answer": "Ce sont des oppidas",
+      "difficulty": "easy",
+      "explanation": "Un oppidum (pluriel: oppida) sont des plateaux en hauteur construits par les Celtes qui ont servi à de places fortes et de centre ville. Les menhirs n'ont rien à voir avec les Celtes."
+    },
+    {
+      "id": "gaulois5",
+      "prompt": "Que signifie Ουερκιγγέτοριχς ?",
+      "image": "media/Vercingetorix_stater_CdM.jpg",
+      "choices": ["Roi Suprême des Guerriers", "Grand Roi-Druide", "Roi Suprême du Monde", "Grand Guerrier du Monde"],
+	  "answer": "Roi Suprême des Guerriers",
+      "difficulty": "easy",
+      "explanation": "Ver: le plus grand, suprême, cingeto: fantassins, guerriers à pied, rex: roi"
+    },
+    {
+      "id": "gaulois6",
+      "prompt": "Les Celtes ont participé à la géopolitique du monde méditerranéen. A quelle campagne militaire les Celtes N'ont PAS participé ?",
+      "image": "media/Galatian_head_Thrace_detail.jpg",
+      "choices": ["Guerres Puniques (Hannibal le Carthaginois)", "Conflit Egypto-Hittite (Ramsès II)", "Pillage de Delphes (Brennos et Akichorios) ", "Guerre de Syrie (Pharaon Ptolémée IV)"],
+	  "answer": "Conflit Egypto-Hittite (Ramsès II)",
+      "difficulty": "easy",
+      "explanation": "Hannibal et Ptolémée recrutent des mercenaires celtes, l'un au sud de la Gaule, l'autre en Galatie (Turquie actuelle) où des Celtes se sont installés après la tentative du siège de Delphes."
+    }
+  ]
+}
